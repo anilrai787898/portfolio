@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api/ask-anil", "destination": "/api/ask-anil.js" }
+  ]
+}
